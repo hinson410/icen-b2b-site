@@ -191,7 +191,7 @@ h1, h2, h3, h4 { color: var(--navy); line-height: 1.22; font-weight: 700; }
 }
 .prod-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
 .prod-media { background: #fbfdff; padding: 22px 22px 0; }
-.prod-media img { aspect-ratio: 1/1; object-fit: contain; border-radius: 12px; }
+.prod-media img { width: 100%; aspect-ratio: 1/1; object-fit: contain; border-radius: 12px; }
 .prod-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
 .prod-body h3 { font-size: 16.5px; }
 .prod-tags { display: flex; gap: 6px; flex-wrap: wrap; }
