@@ -1,0 +1,83 @@
+{
+  "_说明": "把下面每个占位值换成真实内容。参数只写官方资料里能查到的，查不到就留空字符串，不要猜。改完先跑 check，再跑 render --write，最后跑 register --write。",
+
+  "slug": "型号小写英文-品类后缀",
+  "category": "anesthesia | clinical-laboratory | hematology-laboratory | monitoring | patient-monitors | radiology | ultrasound | ventilators | veterinary | veterinary-surgery",
+  "category_label": "品类页显示名，例如 Anesthesia Systems",
+
+  "name": "Mindray <型号> <产品类型>，品牌 + 型号 + 类型，用于 H1 和面包屑",
+  "type_label": "卡片上方小标签，例如 Anesthesia",
+  "brand": "Mindray",
+  "model": "<型号>，仅型号，例如 BC-2800 Vet",
+
+  "title": "SEO 标题，≤60 字符，格式：Mindray <型号> <类型> | ICEN Medical",
+  "description": "meta 描述，70–155 字符，首句给结论 + 关键参数。注意 og/twitter 都用它",
+  "image": "https://icenmedical.com/assets/og/<品类>-<slug>.jpg，由 tools/make-og-images.py 生成",
+  "image_alt": "与 title 相同",
+
+  "hero_src": "/assets/img/<图片文件名>.webp，必须先放进 assets/img",
+  "hero_img_alt": "描述画面的英文 alt，例如 Mindray BC-2800 Vet veterinary hematology analyzer",
+  "lead": "首屏摘要，120–200 字符，写型号 + 3 个可核实参数 + 供货说明",
+
+  "overview_heading": "概述小标题，一句有信息量的话，不要写 Introduction",
+  "overview": [
+    "第 1 段：这是什么、给谁用、核心参数",
+    "第 2 段：与同类型号的差异点",
+    "第 3 段：产能 / 存储 / 显示等其余可核实参数"
+  ],
+
+  "applications": ["应用场景 1", "应用场景 2", "应用场景 3", "应用场景 4"],
+  "audience": ["目标客户 1", "目标客户 2", "目标客户 3", "目标客户 4"],
+
+  "features": ["卖点 1", "卖点 2", "卖点 3", "卖点 4", "卖点 5", "卖点 6"],
+
+  "spec_heading": "<name> - key specifications",
+  "specs": [
+    ["Brand", "Mindray"],
+    ["Model", "<型号>"],
+    ["Category", "<产品类型小写>"],
+    ["<参数名>", "<参数值>"],
+    ["<参数名>", "<参数值>"],
+    ["<参数名>", "<参数值>"],
+    ["<参数名>", "<参数值>"],
+    ["<参数名>", "<参数值>"]
+  ],
+
+  "scope_label": "<品类相关的一句话定位，例如 Veterinary diagnostics scope>",
+  "scope_text": "选型逻辑：这个品类按什么指标挑、什么场景该往上/往下选。",
+
+  "related": [
+    { "href": "/products/<品类>/<同品类型号>", "text": "<对应产品名>" },
+    { "href": "/products/<品类>/<同品类型号2>", "text": "<对应产品名>" },
+    { "href": "/products/<品类>/", "text": "<品类名> category" },
+    { "href": "/resources/<相关指南>", "text": "<指南标题>" }
+  ],
+
+  "faq_heading": "Common questions about <name>",
+  "faq": [
+    ["问题 1", "回答 1，含可核实参数"],
+    ["问题 2", "回答 2"],
+    ["问题 3", "回答 3"],
+    ["问题 4", "回答 4"],
+    ["问题 5", "回答 5"],
+    ["问题 6", "回答 6"]
+  ],
+
+  "related2": [
+    { "href": "/products/<品类>/", "text": "<品类名> category" },
+    { "href": "/products/<品类>/<型号>", "text": "<产品名>" },
+    { "href": "/products/<品类>/<型号>", "text": "<产品名>" },
+    { "href": "/products/<品类>/<型号>", "text": "<产品名>" }
+  ],
+  "related_extra": { "href": "/products/<品类>/<型号>", "text": "<产品名>" },
+
+  "card_specs": ["列表页 5 条要点 1", "要点 2", "要点 3", "要点 4", "要点 5"],
+  "card_tags": ["<品类标签>"],
+
+  "_可选字段": {
+    "hero_video": "有官方产品视频才填，填了首屏第二个按钮就从 WhatsApp 变成 Watch Product Video",
+    "hero_wa": "填 false 可去掉首屏 WhatsApp 按钮，默认保留",
+    "schema_image": "Product 结构化数据用图，留空则用 hero_src 的绝对地址",
+    "product_desc": "Product 结构化数据描述，留空则用站内统一模板句"
+  }
+}
