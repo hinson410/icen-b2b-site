@@ -133,9 +133,11 @@ def extract(path):
     d["slug"] = slug.split("/")[1]
     d["name"] = _one(r"<h1>([^<]*)</h1>", main, "h1").group(1)
     d["type_label"] = _one(r'<span class="eyebrow">([^<]*)</span><h1>', main, "eyebrow").group(1)
-    bc = _one(r'<div class="breadcrumb">.*?<a href="/products">\s*Products\s*</a>\s*<span>/\s*</span>\s*'
-              r'<span>([^<]*)</span>', main, "breadcrumb category").group(1)
-    d["category_label"] = bc.strip()
+    # 品类既可能是纯文本 <span>，也可能已是独立品类页链接 <a href="/products/<cat>/">
+    _bcm = _one(r'<div class="breadcrumb">.*?<a href="/products">\s*Products\s*</a>\s*<span>/\s*</span>\s*'
+                r'(?:<a href="/products/[^"]*/">([^<]*)</a>|<span>([^<]*)</span>)',
+                main, "breadcrumb category")
+    d["category_label"] = (_bcm.group(1) or _bcm.group(2)).strip()
     em = _one(r"<strong>Brand:</strong>(.*?)<strong>Model:</strong>(.*?)<br/>",
               main, "brand/model")
     d["brand"] = re.sub(r"(?:&nbsp;|&middot;|·|\s)+$", "", em.group(1).strip())
@@ -238,8 +240,10 @@ def render_main(d):
     # 1 hero
     o.append('<section class="product-hero section"><div class="container">')
     o.append('<div class="breadcrumb"><a href="/">Home</a><span>/</span>'
-             '<a href="/products">Products</a><span>/</span><span>%s</span>'
-             '<span>/</span><span>%s</span></div>' % (d["category_label"], name))
+             '<a href="/products">Products</a><span>/</span>'
+             '<a href="/products/%s/">%s</a>'
+             '<span>/</span><span>%s</span></div>'
+             % (d["category"], d["category_label"], name))
     o.append('<div class="product-hero-grid"><div class="product-image-panel">')
     o.append('<img alt="%s" loading="%s" src="%s"/>'
              % (d["hero_img_alt"], d.get("hero_loading", "eager"), d["hero_src"]))
@@ -357,13 +361,13 @@ def _jd(obj):
 
 def render_schema(d):
     url = "%s/products/%s/%s" % (SITE, d["category"], d["slug"])
-    anchor = CAT_ANCHOR.get(d["category"], d["category"])
+    cat_url = "%s/products/%s/" % (SITE, d["category"])
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://icenmedical.com/"},
         {"@type": "ListItem", "position": 2, "name": "Products",
          "item": "https://icenmedical.com/products"},
         {"@type": "ListItem", "position": 3, "name": unesc(d["category_label"]),
-         "item": "https://icenmedical.com/products#%s" % anchor},
+          "item": cat_url},
         {"@type": "ListItem", "position": 4, "name": unesc(d["name"]), "item": url},
     ]}
     prod = {"@context": "https://schema.org", "@type": "Product",
