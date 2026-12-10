@@ -85,6 +85,22 @@ def unesc(s):
     return html.unescape(s or "")
 
 
+# ---------------------------------------------------------------- schema helpers
+SKIP_SPEC_LABELS = {"brand", "model", "category"}
+_DROP_LABEL = re.compile(r"^(specification note|note\b|model naming\b)", re.I)
+
+
+def norm_mpn(v):
+    """型号单元格若写成「型号（说明）」，只取型号部分。"""
+    return (v or "").split(" (")[0].strip() or (v or "").strip()
+
+
+def is_internal_note(label):
+    """给编辑看的备注不进结构化数据。"""
+    s = (label or "").strip()
+    return bool(_DROP_LABEL.match(s)) or s.lower().endswith("- flag")
+
+
 def read(path):
     with io.open(path, encoding="utf-8", newline="") as f:
         return f.read()
@@ -377,6 +393,21 @@ def render_schema(d):
             "description": d.get("product_desc") or PRODUCT_DESC.format(name=unesc(d["name"])),
             "brand": {"@type": "Brand", "name": unesc(d["brand"])},
             "url": url}
+    # 型号级标识与逐项规格，全部来自本页规格表，不引入新事实
+    model_cell = next((unesc(td) for th, td in d["specs"]
+                       if unesc(th).strip().lower() == "model"), "")
+    mpn = norm_mpn(model_cell or unesc(d["model"]))
+    prod["mpn"] = mpn
+    prod["sku"] = mpn
+    prod["manufacturer"] = {"@type": "Organization", "name": unesc(d["brand"])}
+    props = []
+    for th, td in d["specs"]:
+        label = unesc(th)
+        if label.strip().lower() in SKIP_SPEC_LABELS or is_internal_note(label):
+            continue
+        props.append({"@type": "PropertyValue", "name": label, "value": unesc(td)})
+    if props:
+        prod["additionalProperty"] = props
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": unesc(q),
          "acceptedAnswer": {"@type": "Answer", "text": unesc(a)}} for q, a in d["faq"]]}

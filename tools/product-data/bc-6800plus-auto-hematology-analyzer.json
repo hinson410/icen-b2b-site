@@ -1,0 +1,187 @@
+{
+  "slug": "bc-6800plus-auto-hematology-analyzer",
+  "category": "hematology-laboratory",
+  "category_label": "Hematology &amp; Laboratory",
+  "name": "Mindray BC-6800Plus Auto Hematology Analyzer",
+  "type_label": "Automated Hematology Analyzer",
+  "brand": "Mindray",
+  "model": "BC-6800Plus",
+  "title": "Mindray BC-6800Plus Hematology Analyzer | ICEN",
+  "description": "Mindray BC-6800Plus 5-part hematology analyzer: NRBC on every CBC, up to 200 samples/hour, 100-tube autoloader, 190 uL whole blood.",
+  "image": "https://icenmedical.com/assets/og/products-hematology-laboratory-bc-6800plus-auto-hematology-analyzer.jpg",
+  "image_alt": "Mindray BC-6800Plus Auto Hematology Analyzer | ICEN Medical",
+  "hero_src": "/assets/img/mindray-bc6800plus-kv.webp",
+  "hero_img_alt": "Mindray BC-6800Plus auto hematology analyzer",
+  "hero_loading": "eager",
+  "hero_wa": true,
+  "schema_image": "https://icenmedical.com/assets/img/mindray-bc6800plus-kv.jpg",
+  "lead": "The BC-6800Plus reports a 5-part differential with NRBC on every CBC, runs up to 200 samples per hour from a 100-tube autoloader, and samples 190 uL of whole blood. ICEN supplies it with export documentation.",
+  "overview_heading": "A high-throughput CBC analyzer that reports NRBC on every sample",
+  "overview": [
+    "The BC-6800Plus is Mindray's high-throughput five-part hematology analyzer, positioned above the BC-6800 for laboratories where sample volume and flagging quality both matter. It reports a routine CBC with five-part white cell differentiation and adds NRBC and basophil results from the WNB channel on every CBC, without an extra reagent or a separate run. WBC-N is available from the same channel as a research parameter.",
+    "Throughput reaches 200 samples per hour in CBC+DIFF and 120 per hour when reticulocytes are included. The autoloader holds up to 100 tubes and can return a rack for an automatic rerun or reflex check when a result triggers the review criteria, so repeat testing does not need an operator at the instrument.",
+    "The analyzer uses SF Cube technology - scatter, fluorescence and three-dimensional analysis - to separate cell clusters, with Focusing Flow-DC for red cells and platelets and a cyanide-free reagent for hemoglobin. It offers CBC, CBC+DIFF, CBC+DIFF+RET, CBC+RET and RET modes, stores up to 100,000 results with numeric and graphical data, and reports seven body fluid parameters from the same instrument."
+  ],
+  "applications": [
+    "Routine CBC and five-part differential in hospital core laboratories",
+    "High-volume screening where NRBC on every CBC reduces slide review",
+    "Body fluid cell counting with seven reportable body fluid parameters",
+    "Adding reticulocyte and PLT-O testing without a second analyzer"
+  ],
+  "audience": [
+    "Hospital clinical laboratories",
+    "Reference and private laboratory chains",
+    "Diagnostic centers running more than 100 samples a day",
+    "Laboratory equipment distributors"
+  ],
+  "features": [
+    "Up to 200 samples per hour in CBC+DIFF, and 120 per hour with reticulocytes.",
+    "NRBC and basophil results from the WNB channel on every CBC, with no extra reagent.",
+    "SF Cube technology combines scatter, fluorescence and 3D analysis to separate cell clusters.",
+    "Automatic rerun and reflex: the autoloader returns a rack when review criteria are triggered.",
+    "100-tube autoloader with 190 uL whole-blood sampling, or 40 uL in prediluted mode.",
+    "Stores up to 100,000 results with numeric and graphical information."
+  ],
+  "spec_heading": "Mindray BC-6800Plus Auto Hematology Analyzer - key specifications",
+  "specs": [
+    [
+      "Brand",
+      "Mindray"
+    ],
+    [
+      "Model",
+      "BC-6800Plus"
+    ],
+    [
+      "Category",
+      "Automated hematology analyzer"
+    ],
+    [
+      "Test modes",
+      "CBC, CBC+DIFF, CBC+DIFF+RET, CBC+RET, RET"
+    ],
+    [
+      "Reportable parameters",
+      "37 whole-blood parameters covering the 5-part WBC differential, NRBC, RET and PLT-O"
+    ],
+    [
+      "Research parameters",
+      "42 whole-blood parameters, including NLR, PLR, RBC-O and PLT-O"
+    ],
+    [
+      "Body fluid parameters",
+      "7 reportable and 11 research parameters"
+    ],
+    [
+      "Throughput",
+      "Up to 200 samples per hour (CBC+DIFF); 120 per hour (CBC+DIFF+RET or RET); 40 per hour (body fluid)"
+    ],
+    [
+      "Sample volume",
+      "190 uL whole blood (autoloader); 130 uL whole blood or body fluid (open vial); 40 uL prediluted"
+    ],
+    [
+      "Loading capacity",
+      "Up to 100 sample tubes"
+    ],
+    [
+      "Analysis principles",
+      "SF Cube (scatter, fluorescence, 3D analysis) for WBC, 5-part differential, NRBC, RET and PLT-O; Focusing Flow-DC for RBC and PLT; cyanide-free reagent for hemoglobin"
+    ],
+    [
+      "Graphics",
+      "2 histograms (RBC, PLT); 3 three-dimensional scattergrams (DIFF, WNB, RET); 5 two-dimensional scattergrams"
+    ],
+    [
+      "Data storage",
+      "Up to 100,000 results with numeric and graphical information"
+    ],
+    [
+      "Operating environment",
+      "15-32 &#176;C, 30-85% relative humidity"
+    ],
+    [
+      "Carryover",
+      "1.0% or less"
+    ]
+  ],
+  "scope_label": "Hematology analyzer selection",
+  "scope_text": "Five-part analyzers are usually compared on throughput, autoloader capacity and what the routine CBC reports without extra reagent. The BC-6800Plus is the higher-throughput model in the BC-6800 family, rated at 200 samples per hour for CBC+DIFF. A laboratory running fewer than about 100 samples a day rarely needs that headroom, and the lower-throughput models in the same family leave more budget for reagents.",
+  "related": [
+    {
+      "href": "/products/hematology-laboratory/bc-6800-auto-hematology-analyzer",
+      "text": "Mindray BC-6800 Auto Hematology Analyzer"
+    },
+    {
+      "href": "/products/hematology-laboratory/bc-7600-series-hematology-analyzer",
+      "text": "Mindray BC-7600 Series Auto Hematology Analyzer"
+    },
+    {
+      "href": "/products/hematology-laboratory/",
+      "text": "Hematology &amp; Laboratory category"
+    },
+    {
+      "href": "/resources/how-to-choose-5-part-hematology-analyzer",
+      "text": "How to choose a 5-part hematology analyzer"
+    }
+  ],
+  "faq_heading": "Common questions about Mindray BC-6800Plus Auto Hematology Analyzer",
+  "faq": [
+    [
+      "What is the throughput of the BC-6800Plus?",
+      "Up to 200 samples per hour in CBC+DIFF mode, 120 samples per hour when reticulocytes are included, and 40 samples per hour in body fluid mode."
+    ],
+    [
+      "Does the BC-6800Plus report NRBC on a routine CBC?",
+      "Yes. The WNB channel reports NRBC and basophils on every CBC, so the NRBC count and percentage are produced without extra reagent or a separate run. WBC-N from the same channel is a research parameter."
+    ],
+    [
+      "How much sample does the BC-6800Plus need?",
+      "190 uL of whole blood through the autoloader, 130 uL from an open whole-blood vial, 40 uL in prediluted mode, and 130 uL for body fluid."
+    ],
+    [
+      "How many tubes can it load?",
+      "The autoloader holds up to 100 sample tubes and can return a rack for an automatic rerun or reflex check when results trigger the criteria."
+    ],
+    [
+      "Which measurement modes are available?",
+      "CBC, CBC+DIFF, CBC+DIFF+RET, CBC+RET and RET."
+    ],
+    [
+      "How many results does it store?",
+      "Up to 100,000 results, including both numeric and graphical information."
+    ]
+  ],
+  "related2": [
+    {
+      "href": "/products/hematology-laboratory/",
+      "text": "Hematology &amp; Laboratory category"
+    },
+    {
+      "href": "/products/hematology-laboratory/bc-5390crp-hematology-analyzer",
+      "text": "Mindray BC-5390CRP Hematology Analyzer"
+    },
+    {
+      "href": "/products/hematology-laboratory/bc-5120-auto-hematology-analyzer",
+      "text": "Mindray BC-5120 Auto Hematology Analyzer"
+    },
+    {
+      "href": "/resources/3-part-vs-5-part-hematology-analyzer",
+      "text": "3-part vs 5-part hematology analyzers"
+    }
+  ],
+  "related_extra": {
+    "href": "/products/clinical-laboratory/cal-9000-cellular-analysis-line",
+    "text": "Mindray CAL 9000 Cellular Analysis Line"
+  },
+  "card_specs": [
+    "5-part DIFF with NRBC on every CBC",
+    "Up to 200 samples/hour (CBC+DIFF)",
+    "100-tube autoloader, 190 uL whole blood",
+    "SF Cube 3D analysis, cyanide-free HGB",
+    "Body fluid: 7 reportable parameters"
+  ],
+  "card_tags": [
+    "Hematology"
+  ]
+}
