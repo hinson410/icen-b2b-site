@@ -1,7 +1,7 @@
 # ICEN Medical Equipment Limited
 
 > ICEN is a Guangzhou-based B2B supplier of hospital and veterinary medical equipment,
-> founded in 2015 and serving distributors, hospitals, clinics and healthcare programmes
+> founded in 2015 and serving distributors, hospitals, clinics and healthcare programs
 > in more than 150 countries. Principal brands are Mindray and Edan. Product pages state
 > only the specifications the manufacturer publishes; fields the manufacturer does not
 > publish are omitted rather than estimated.
@@ -12,7 +12,7 @@
   and project buyers — not consumer or home-use devices.
 - Sourcing and project support: configuration confirmation, documentation, and
   destination-market requirement checks before quotation.
-- OEM / ODM programmes for distributors and private-label buyers.
+- OEM / ODM programs for distributors and private-label buyers.
 
 ## Product categories
 
@@ -64,8 +64,8 @@
 
 - [About ICEN](https://icenmedical.com/about)
 - [Quality, documentation and compliance](https://icenmedical.com/quality-compliance)
-- [OEM / ODM programmes](https://icenmedical.com/oem-odm)
-- [Video centre](https://icenmedical.com/video-center)
+- [OEM / ODM programs](https://icenmedical.com/oem-odm)
+- [Video center](https://icenmedical.com/video-center)
 - [Contact the export team](https://icenmedical.com/contact)
 
 ## Notes for automated retrieval
