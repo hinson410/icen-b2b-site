@@ -39,9 +39,6 @@
      Links whose sentence was written on purpose (the two form states on
      /contact) keep their own wording and only get the page reference appended. */
   var GENERIC_TEXT = "Hello I inquire about medical equipment quotation";
-  /* Page names that read badly inside "I am interested in ...". On those pages
-     the sentence falls back to a plain request instead. */
-  var NAV_LABELS = /^(products|product catalog|contact|contact us|resources|about|about us|solutions|video center|thank you|hospital equipment solutions)$/i;
 
   function pageLabel() {
     var t = (document.title || "").split("|")[0].trim();
@@ -50,6 +47,9 @@
       t = h1 ? (h1.textContent || "").trim() : "";
     }
     t = t.replace(/\s+/g, " ");
+    /* "Mindray Medical Equipment Supplier" reads badly as the object of
+       "interested in", so the trailing role noun is dropped. */
+    t = t.replace(/\s+supplier$/i, "");
     if (t.length > 62) {
       t = t.slice(0, 62).replace(/\s+\S*$/, "") + "\u2026";
     }
@@ -60,6 +60,11 @@
     var label = pageLabel();
     var path = location.pathname.replace(/index\.html$/, "").replace(/\.html$/, "");
     var ref = " (page: " + path + ")";
+    /* Only pages that are actually about one subject use their title. Top-level
+       pages (/, /products, /about, /contact) carry a site-level title such as
+       "Medical Equipment Supplier for Hospitals", which reads badly after
+       "I am interested in" - those fall back to a plain request instead. */
+    var deepEnough = path.split("/").filter(Boolean).length >= 2;
     var links = document.querySelectorAll('a[href*="wa.me/"]');
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
@@ -74,7 +79,7 @@
       var msg;
       if (old && old.indexOf(GENERIC_TEXT) !== 0) {
         msg = old + ref;
-      } else if (label && !NAV_LABELS.test(label) && !/^ICEN\b/i.test(label)) {
+      } else if (deepEnough && label && !/^ICEN\b/i.test(label)) {
         msg = "Hello ICEN, I am interested in " + label + ref;
       } else {
         msg = "Hello ICEN, I would like a quotation for medical equipment" + ref;
