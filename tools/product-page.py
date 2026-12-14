@@ -160,8 +160,14 @@ def extract(path):
     d["model"] = em.group(2).strip()
 
     # ---- hero
-    im = _one(r'<img alt="([^"]*)" loading="(\w+)" src="([^"]*)"/>', main, "hero img")
-    d["hero_img_alt"], d["hero_loading"], d["hero_src"] = im.group(1), im.group(2), im.group(3)
+    im = _one(r'<div class="product-image-panel">\s*<img\b[^>]*>', main, "hero img")
+    _tag = im.group(0)
+    _at = dict(re.findall(r'([a-z-]+)="([^"]*)"', _tag))
+    # 属性顺序不固定：fetchpriority / decoding 可能出现在 alt 前后，按名取值
+    d["hero_img_alt"] = _at.get("alt", "")
+    d["hero_loading"] = _at.get("loading", "eager")
+    d["hero_src"] = _at.get("src", "")
+    d["hero_fetchpriority"] = _at.get("fetchpriority")
     d["lead"] = _one(r'<p class="lead">(.*?)</p>', main, "lead").group(1)
     # 第二按钮：WhatsApp / 产品视频 / 无
     d["hero_wa"] = ('href="https://wa.me/' in main.split('class="product-actions"')[1][:600])
@@ -261,8 +267,9 @@ def render_main(d):
              '<span>/</span><span>%s</span></div>'
              % (d["category"], d["category_label"], name))
     o.append('<div class="product-hero-grid"><div class="product-image-panel">')
-    o.append('<img alt="%s" loading="%s" src="%s"/>'
-             % (d["hero_img_alt"], d.get("hero_loading", "eager"), d["hero_src"]))
+    _fp = (' fetchpriority="%s"' % d["hero_fetchpriority"]) if d.get("hero_fetchpriority") else ''
+    o.append('<img%s alt="%s" loading="%s" src="%s"/>'
+             % (_fp, d["hero_img_alt"], d.get("hero_loading", "eager"), d["hero_src"]))
     o.append('</div><div class="product-hero-copy">')
     o.append('<span class="eyebrow">%s</span><h1>%s</h1><p class="lead">%s</p>'
              % (d["type_label"], name, d["lead"]))

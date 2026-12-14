@@ -100,6 +100,14 @@ h1, h2, h3, h4 { color: var(--navy); line-height: 1.22; font-weight: 700; }
 .nav-links a.active { color: var(--blue); }
 .nav-cta { margin-left: 14px; }
 
+/* 语言切换器（/es/ 与 /fr/ 页面） */
+.nav-lang { display: flex; align-items: center; gap: 2px; margin-left: 10px;
+  padding-left: 10px; border-left: 1px solid var(--line); }
+.nav-lang a { font-size: 12px; font-weight: 600; letter-spacing: .4px;
+  padding: 5px 6px; border-radius: 6px; color: var(--muted); }
+.nav-lang a:hover { color: var(--blue); background: var(--soft); }
+.nav-lang a.is-current { color: #fff; background: var(--navy); }
+
 .nav-toggle {
   display: none; background: none; border: 1px solid var(--line);
   border-radius: 10px; width: 44px; height: 44px; cursor: pointer;
@@ -575,6 +583,7 @@ h2[id] { scroll-margin-top: 120px; }
   .nav-links.open { display: flex; }
   .nav-links a { padding: 12px 10px; font-size: 16px; }
   .nav-cta { margin-left: 0; margin-top: 10px; }
+  .nav-lang { margin-left: 0; margin-top: 10px; padding-left: 0; border-left: 0; }
   .nav-toggle { display: inline-flex; }}
 
 /* ---------- Company credential panels ----------
