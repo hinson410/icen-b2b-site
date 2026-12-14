@@ -86,27 +86,45 @@ h1, h2, h3, h4 { color: var(--navy); line-height: 1.22; font-weight: 700; }
 }
 .site-header.scrolled { box-shadow: var(--shadow-sm); }
 .nav-wrap { display: flex; align-items: center; justify-content: space-between; height: 74px; }
+/* 导航比正文列宽一档：9 个主导航 + 语言切换器 + CTA 在 1180px 里放不下 */
+.site-header .container { width: min(1320px, 96%); }
 .brand { display: inline-flex; align-items: center; gap: 12px; flex-shrink: 0;}
 .brand img { height: 46px; width: auto; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-text strong { color: var(--navy); font-size: 18px; letter-spacing: .3px; }
 .brand-text span { color: var(--muted); font-size: 11px; letter-spacing: .4px; }
 
-.nav-links { display: flex; align-items: center; gap: 6px; }
+.nav-links { display: flex; align-items: center; gap: 3px; }
 .nav-links a {
-  color: var(--ink); font-weight: 500; padding: 9px 10px;
+  color: var(--ink); font-weight: 500; padding: 9px 8px;
   border-radius: 8px; font-size: 15px; white-space: nowrap;}
 .nav-links a:hover { color: var(--blue); background: var(--soft); }
 .nav-links a.active { color: var(--blue); }
 .nav-cta { margin-left: 14px; }
 
 /* 语言切换器（/es/ 与 /fr/ 页面） */
-.nav-lang { display: flex; align-items: center; gap: 2px; margin-left: 10px;
-  padding-left: 10px; border-left: 1px solid var(--line); }
+.nav-lang { display: flex; align-items: center; gap: 0; margin-left: 8px;
+  padding-left: 8px; border-left: 1px solid var(--line); }
 .nav-lang a { font-size: 12px; font-weight: 600; letter-spacing: .4px;
-  padding: 5px 6px; border-radius: 6px; color: var(--muted); }
+  padding: 5px 5px; border-radius: 6px; color: var(--muted); }
 .nav-lang a:hover { color: var(--blue); background: var(--soft); }
 .nav-lang a.is-current { color: #fff; background: var(--navy); }
+
+/* 窄桌面收紧档：ES/FR 标签比英文长，1241-1560px 内逐级压字号与内边距，
+   保证 11 项导航 + 切换器 + CTA 始终在 header 容器内，不横向溢出。 */
+@media (min-width: 1241px) and (max-width: 1560px) {
+  .nav-links { gap: 2px; }
+  .nav-links a { font-size: 14px; padding: 9px 7px; }
+  .nav-lang a { font-size: 12px; padding: 5px 5px; }
+}
+@media (min-width: 1241px) and (max-width: 1320px) {
+  .nav-links a { font-size: 13.5px; padding: 9px 6px; }
+  .nav-lang { margin-left: 6px; padding-left: 6px; }
+  .nav-lang a { font-size: 12px; padding: 5px 5px; }
+  .nav-cta { margin-left: 10px; }
+  .brand { gap: 10px; }
+  .brand img { height: 42px; }
+}
 
 .nav-toggle {
   display: none; background: none; border: 1px solid var(--line);
