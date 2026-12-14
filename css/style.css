@@ -39,6 +39,7 @@ body {
 }
 
 img { max-width: 100%; display: block; }
+.product-image-panel img { height: auto; }
 a { color: var(--blue); text-decoration: none; }
 ul { list-style: none; }
 
