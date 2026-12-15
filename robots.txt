@@ -4,6 +4,6 @@ Allow: /
 Disallow: /*.html$
 # product links must not create crawlable duplicate pages
 Disallow: /*?product=
-Content-Signal: search=yes,ai-input=yes,ai-train=yes,use=reference
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://icenmedical.com/sitemap.xml
