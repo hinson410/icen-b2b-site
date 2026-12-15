@@ -14,6 +14,75 @@
 - [Buying guides and reference material](https://icenmedical.com/resources): procurement
   and selection guides.
 
+## Localized versions
+
+Spanish (`/es/`) and French (`/fr/`) versions exist for the pages listed below.
+Any page not listed here is available in English only.
+
+### Español (es)
+
+- [Proveedor de equipos médicos para hospitales](https://icenmedical.com/es/)
+- [Contacto con ICEN Medical Equipment](https://icenmedical.com/es/contact)
+- [Calidad, documentación y cumplimiento en equipos médicos](https://icenmedical.com/es/quality-compliance)
+- [Sistemas de anestesia](https://icenmedical.com/es/products/anesthesia/)
+- [Analizadores de química clínica](https://icenmedical.com/es/products/clinical-laboratory/)
+- [Analizadores de hematología](https://icenmedical.com/es/products/hematology-laboratory/)
+- [Bombas de infusión y de jeringa](https://icenmedical.com/es/products/infusion/)
+- [ECG y desfibriladores](https://icenmedical.com/es/products/monitoring/)
+- [Monitores de pacientes](https://icenmedical.com/es/products/patient-monitors/)
+- [Sistemas de radiografía digital](https://icenmedical.com/es/products/radiology/)
+- [Sistemas de ecografía](https://icenmedical.com/es/products/ultrasound/)
+- [Ventiladores de UCI](https://icenmedical.com/es/products/ventilators/)
+- [Cirugía e imagen veterinaria](https://icenmedical.com/es/products/veterinary-surgery/)
+- [Ecografía veterinaria y equipamiento de laboratorio](https://icenmedical.com/es/products/veterinary/)
+- [Analizador de química clínica Mindray BS-360E](https://icenmedical.com/es/products/clinical-laboratory/bs-360e-clinical-chemistry-analyzer)
+- [Analizador de hematología de 5 partes Mindray BC-5000](https://icenmedical.com/es/products/hematology-laboratory/bc-5000-auto-5-diff-hematology-analyzer)
+- [Analizador de hematología Mindray BC-6800](https://icenmedical.com/es/products/hematology-laboratory/bc-6800-auto-hematology-analyzer)
+- [Monitor de pacientes Mindray BeneVision N12](https://icenmedical.com/es/products/patient-monitors/benevision-n12-patient-monitor)
+- [Monitor de pacientes Mindray ePM 10](https://icenmedical.com/es/products/patient-monitors/epm-10-patient-monitor)
+- [Monitor de pacientes Mindray ePM 12](https://icenmedical.com/es/products/patient-monitors/epm-12-patient-monitor)
+- [Monitor de pacientes Mindray ePM 15](https://icenmedical.com/es/products/patient-monitors/epm-15-patient-monitor)
+- [Sistema de ecografía Mindray DC-70](https://icenmedical.com/es/products/ultrasound/dc-70-obstetrics-and-gynecology-ultrasound-system)
+- [Sistema de ecografía Mindray Resona 7](https://icenmedical.com/es/products/ultrasound/resona-7-premium-ultrasound-system)
+- [Ventilador Mindray SV800](https://icenmedical.com/es/products/ventilators/sv800-ventilator)
+- [Soluciones de equipamiento para laboratorio clínico](https://icenmedical.com/es/solutions/clinical-laboratory)
+- [Soluciones de equipamiento de diagnóstico por imagen](https://icenmedical.com/es/solutions/diagnostic-imaging)
+- [Soluciones de equipamiento hospitalario](https://icenmedical.com/es/solutions/hospital-setup)
+- [Configuración de equipamiento de UCI y cuidados críticos](https://icenmedical.com/es/solutions/icu-critical-care)
+- [Configuración de equipamiento de quirófano](https://icenmedical.com/es/solutions/operating-room)
+
+### Français (fr)
+
+- [Fournisseur d'équipements médicaux pour hôpitaux](https://icenmedical.com/fr/)
+- [Contacter ICEN Medical Equipment](https://icenmedical.com/fr/contact)
+- [Qualité, documentation et conformité du matériel médical](https://icenmedical.com/fr/quality-compliance)
+- [Systèmes d'anesthésie](https://icenmedical.com/fr/products/anesthesia/)
+- [Analyseurs de biochimie clinique](https://icenmedical.com/fr/products/clinical-laboratory/)
+- [Analyseurs d'hématologie](https://icenmedical.com/fr/products/hematology-laboratory/)
+- [Pompes à perfusion et pousse-seringues](https://icenmedical.com/fr/products/infusion/)
+- [ECG et défibrillateurs](https://icenmedical.com/fr/products/monitoring/)
+- [Moniteurs de patients](https://icenmedical.com/fr/products/patient-monitors/)
+- [Systèmes de radiographie numérique](https://icenmedical.com/fr/products/radiology/)
+- [Systèmes d'échographie](https://icenmedical.com/fr/products/ultrasound/)
+- [Ventilateurs de réanimation](https://icenmedical.com/fr/products/ventilators/)
+- [Chirurgie et imagerie vétérinaires](https://icenmedical.com/fr/products/veterinary-surgery/)
+- [Échographie vétérinaire et équipement de laboratoire](https://icenmedical.com/fr/products/veterinary/)
+- [Analyseur de chimie clinique Mindray BS-360E](https://icenmedical.com/fr/products/clinical-laboratory/bs-360e-clinical-chemistry-analyzer)
+- [Analyseur d'hématologie 5 populations Mindray BC-5000](https://icenmedical.com/fr/products/hematology-laboratory/bc-5000-auto-5-diff-hematology-analyzer)
+- [Analyseur d'hématologie Mindray BC-6800](https://icenmedical.com/fr/products/hematology-laboratory/bc-6800-auto-hematology-analyzer)
+- [Moniteur de patient Mindray BeneVision N12](https://icenmedical.com/fr/products/patient-monitors/benevision-n12-patient-monitor)
+- [Moniteur de patient Mindray ePM 10](https://icenmedical.com/fr/products/patient-monitors/epm-10-patient-monitor)
+- [Moniteur de patient Mindray ePM 12](https://icenmedical.com/fr/products/patient-monitors/epm-12-patient-monitor)
+- [Moniteur de patient Mindray ePM 15](https://icenmedical.com/fr/products/patient-monitors/epm-15-patient-monitor)
+- [Échographe Mindray DC-70](https://icenmedical.com/fr/products/ultrasound/dc-70-obstetrics-and-gynecology-ultrasound-system)
+- [Échographe Mindray Resona 7](https://icenmedical.com/fr/products/ultrasound/resona-7-premium-ultrasound-system)
+- [Ventilateur Mindray SV800](https://icenmedical.com/fr/products/ventilators/sv800-ventilator)
+- [Solutions d'équipement de laboratoire clinique](https://icenmedical.com/fr/solutions/clinical-laboratory)
+- [Solutions d'équipement d'imagerie diagnostique](https://icenmedical.com/fr/solutions/diagnostic-imaging)
+- [Solutions d'équipement hospitalier](https://icenmedical.com/fr/solutions/hospital-setup)
+- [Configuration d'équipement de réanimation et de soins critiques](https://icenmedical.com/fr/solutions/icu-critical-care)
+- [Configuration d'équipement de bloc opératoire](https://icenmedical.com/fr/solutions/operating-room)
+
 ## What ICEN supplies
 
 - New, manufacturer-authorised clinical and veterinary equipment for hospitals, distributors
@@ -52,7 +121,7 @@
 One entry per model page. Each page states only the specifications the manufacturer
 publishes; fields the manufacturer does not publish are omitted rather than estimated.
 
-### Veterinary Diagnostics (18 models)
+### Veterinary Diagnostics
 
 - [Edan Acclarix AX3 Vet Veterinary Ultrasound System](https://icenmedical.com/products/veterinary/edan-acclarix-ax3-vet-ultrasound-system)
 - [Edan Acclarix AX8 Vet Diagnostic Ultrasound System](https://icenmedical.com/products/veterinary/edan-acclarix-ax8-vet-ultrasound-system)
@@ -73,7 +142,7 @@ publishes; fields the manufacturer does not publish are omitted rather than esti
 - [Mindray Vetus 9 Veterinary Ultrasound System](https://icenmedical.com/products/veterinary/vetus-9-veterinary-ultrasound-system)
 - [Mindray uMEC12 Vet Veterinary Monitor](https://icenmedical.com/products/veterinary/umec12-vet-veterinary-monitor)
 
-### Ultrasound Imaging (14 models)
+### Ultrasound Imaging
 
 - [Mindray Consona N5 Diagnostic Ultrasound System](https://icenmedical.com/products/ultrasound/consona-n5-diagnostic-ultrasound-system)
 - [Mindray DC-28 Color Doppler Ultrasound System](https://icenmedical.com/products/ultrasound/dc-28-color-doppler-ultrasound-system)
@@ -90,7 +159,7 @@ publishes; fields the manufacturer does not publish are omitted rather than esti
 - [Mindray TE7 Point of Care Ultrasound System](https://icenmedical.com/products/ultrasound/te7-point-of-care-ultrasound-system)
 - [Mindray TE9 Diagnostic Ultrasound System](https://icenmedical.com/products/ultrasound/te9-diagnostic-ultrasound-system)
 
-### Hematology & Laboratory (13 models)
+### Hematology & Laboratory
 
 - [Mindray BC-10 Auto Hematology Analyzer](https://icenmedical.com/products/hematology-laboratory/bc-10-auto-hematology-analyzer)
 - [Mindray BC-20 Auto Hematology Analyzer](https://icenmedical.com/products/hematology-laboratory/bc-20-auto-hematology-analyzer)
@@ -106,7 +175,7 @@ publishes; fields the manufacturer does not publish are omitted rather than esti
 - [Mindray BC-760 Auto Hematology Analyzer](https://icenmedical.com/products/hematology-laboratory/bc-760-auto-hematology-analyzer)
 - [Mindray BC-7600 Series Auto Hematology Analyzer](https://icenmedical.com/products/hematology-laboratory/bc-7600-series-hematology-analyzer)
 
-### Patient Monitors (13 models)
+### Patient Monitors
 
 - [Mindray BeneVision N1 Patient Monitor](https://icenmedical.com/products/patient-monitors/benevision-n1-patient-monitor)
 - [Mindray BeneVision N12 Patient Monitor](https://icenmedical.com/products/patient-monitors/benevision-n12-patient-monitor)
@@ -122,7 +191,7 @@ publishes; fields the manufacturer does not publish are omitted rather than esti
 - [Mindray ePM 15 Patient Monitor](https://icenmedical.com/products/patient-monitors/epm-15-patient-monitor)
 - [Mindray uMEC 10 Patient Monitor](https://icenmedical.com/products/patient-monitors/umec-10-patient-monitor)
 
-### Anesthesia Systems (9 models)
+### Anesthesia Systems
 
 - [Mindray A1 Anesthesia System](https://icenmedical.com/products/anesthesia/a1-anesthesia-system)
 - [Mindray A3 Anesthesia System](https://icenmedical.com/products/anesthesia/a3-anesthesia-system)
@@ -134,7 +203,7 @@ publishes; fields the manufacturer does not publish are omitted rather than esti
 - [Mindray WATO EX-35 Anesthesia System](https://icenmedical.com/products/anesthesia/wato-ex-35-anesthesia-system)
 - [Mindray WATO EX-65/EX-55 Anesthesia System](https://icenmedical.com/products/anesthesia/wato-ex-65-ex-55-anesthesia-system)
 
-### Clinical Chemistry & Laboratory (8 models)
+### Clinical Chemistry & Laboratory
 
 - [Mindray BS-240E Chemistry Analyzer](https://icenmedical.com/products/clinical-laboratory/bs-240e-chemistry-analyzer)
 - [Mindray BS-360E Clinical Chemistry Analyzer](https://icenmedical.com/products/clinical-laboratory/bs-360e-clinical-chemistry-analyzer)
@@ -145,7 +214,7 @@ publishes; fields the manufacturer does not publish are omitted rather than esti
 - [Mindray CL-2600i Immunoassay Analyzer](https://icenmedical.com/products/clinical-laboratory/cl-2600i-immunoassay-analyzer)
 - [Mindray MR-96A Microplate Reader](https://icenmedical.com/products/clinical-laboratory/mr-96a-microplate-reader)
 
-### Patient Monitoring & Cardiac Care (8 models)
+### Patient Monitoring & Cardiac Care
 
 - [Mindray BeneHeart C2 AED](https://icenmedical.com/products/monitoring/beneheart-c2-aed)
 - [Mindray BeneHeart D3 Defibrillator / Monitor](https://icenmedical.com/products/monitoring/beneheart-d3-defibrillator-monitor)
@@ -156,7 +225,7 @@ publishes; fields the manufacturer does not publish are omitted rather than esti
 - [Mindray BeneHeart R300 12-Lead Electrocardiograph](https://icenmedical.com/products/monitoring/beneheart-r300-12-lead-electrocardiograph)
 - [Mindray VS 600 Vital Signs Monitor](https://icenmedical.com/products/monitoring/vs-600-vital-signs-monitor)
 
-### ICU & Ventilation (7 models)
+### ICU & Ventilation
 
 - [Mindray NB350 Neonatal Noninvasive Ventilator](https://icenmedical.com/products/ventilators/nb350-neonatal-noninvasive-ventilator)
 - [Mindray SV300 Ventilator](https://icenmedical.com/products/ventilators/sv300-ventilator)
@@ -166,7 +235,7 @@ publishes; fields the manufacturer does not publish are omitted rather than esti
 - [Mindray TV50 Transport Ventilator](https://icenmedical.com/products/ventilators/tv50-transport-ventilator)
 - [Mindray TV80 Transport Ventilator](https://icenmedical.com/products/ventilators/tv80-transport-ventilator)
 
-### Infusion Systems (6 models)
+### Infusion Systems
 
 - [Mindray BeneFusion eDS Infusion Supervision System](https://icenmedical.com/products/infusion/benefusion-eds-infusion-supervision-system)
 - [Mindray BeneFusion eSP Syringe Pump](https://icenmedical.com/products/infusion/benefusion-esp-syringe-pump)
@@ -175,7 +244,7 @@ publishes; fields the manufacturer does not publish are omitted rather than esti
 - [Mindray BeneFusion nSP Syringe Pump](https://icenmedical.com/products/infusion/benefusion-nsp-syringe-pump)
 - [Mindray BeneFusion nVP Infusion Pump](https://icenmedical.com/products/infusion/benefusion-nvp-infusion-pump)
 
-### Digital Radiography (DR) (5 models)
+### Digital Radiography (DR)
 
 - [Mindray DigiEye 280 Digital Radiography System](https://icenmedical.com/products/radiology/digieye-280-digital-radiography-system)
 - [Mindray DigiEye 330 Digital Radiography System](https://icenmedical.com/products/radiology/digieye-330-digital-radiography-system)
@@ -183,7 +252,7 @@ publishes; fields the manufacturer does not publish are omitted rather than esti
 - [Mindray DigiEye 680 Digital Radiography System](https://icenmedical.com/products/radiology/digieye-680-digital-radiography-system)
 - [Mindray MobiEye 700 Mobile Radiography System](https://icenmedical.com/products/radiology/mobieye-700-mobile-radiography-system)
 
-### Veterinary Surgery & Imaging (2 models)
+### Veterinary Surgery & Imaging
 
 - [Mindray VeLED Series Veterinary Surgical Lights](https://icenmedical.com/products/veterinary-surgery/veled-series-veterinary-surgical-lights)
 - [Mindray Vetina Veterinary Endoscopy Series](https://icenmedical.com/products/veterinary-surgery/vetina-veterinary-endoscopy-series)
